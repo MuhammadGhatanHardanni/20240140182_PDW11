@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/NIM_PDW11/static/css/main.c7b841d2.css",
-    "main.js": "/NIM_PDW11/static/js/main.1eee3fa8.js",
-    "static/js/453.71158935.chunk.js": "/NIM_PDW11/static/js/453.71158935.chunk.js",
-    "index.html": "/NIM_PDW11/index.html",
-    "main.c7b841d2.css.map": "/NIM_PDW11/static/css/main.c7b841d2.css.map",
-    "main.1eee3fa8.js.map": "/NIM_PDW11/static/js/main.1eee3fa8.js.map",
-    "453.71158935.chunk.js.map": "/NIM_PDW11/static/js/453.71158935.chunk.js.map"
+    "main.css": "/20240140182_PDW11/static/css/main.c7b841d2.css",
+    "main.js": "/20240140182_PDW11/static/js/main.e9dba3a5.js",
+    "static/js/453.71158935.chunk.js": "/20240140182_PDW11/static/js/453.71158935.chunk.js",
+    "index.html": "/20240140182_PDW11/index.html",
+    "main.c7b841d2.css.map": "/20240140182_PDW11/static/css/main.c7b841d2.css.map",
+    "main.e9dba3a5.js.map": "/20240140182_PDW11/static/js/main.e9dba3a5.js.map",
+    "453.71158935.chunk.js.map": "/20240140182_PDW11/static/js/453.71158935.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.c7b841d2.css",
-    "static/js/main.1eee3fa8.js"
+    "static/js/main.e9dba3a5.js"
   ]
 }
